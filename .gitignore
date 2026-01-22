@@ -1,0 +1,62 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+publish/
+publish2/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+
+# Logs
+*.log
+Logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*-backup-*
+*.bak
+
+# Temporary files
+tmpclaude-*
+*.zip
+
+# Claude config (optional - remove if you want to share)
+.claude/
